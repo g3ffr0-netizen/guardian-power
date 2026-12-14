@@ -13,4 +13,5 @@ streamlit run guardian_power.py
 - **Branch:** `main`
 - **Main file path:** `guardian_power.py`
 - **Recommended App URL:** `guardian-power.streamlit.app`
-- **Optional Secret (`Settings → Secrets`):** `GITHUB_TOKEN` (to persist partner inquiries to `guardian_power_inquiries.csv`)
+- **Private Melt Partner Portal Route:** `guardian-power.streamlit.app/partners-melt` (or `?partner=melt`), gated by `MELT_PORTAL_CODE` (default `MELT2027`, configurable in `Settings → Secrets` or env var) and marked `noindex, nofollow`.
+- **Optional Secrets (`Settings → Secrets`):** `GITHUB_TOKEN`, `MELT_PORTAL_CODE`
