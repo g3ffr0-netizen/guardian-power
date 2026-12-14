@@ -60,9 +60,10 @@ def _render_print_brief_html() -> str:
   <div class="card"><strong>Trains &amp; High-Speed Rail</strong><br>800V–1,000V DC traction/auxiliary bus pairing LFP cartridges with parallel ultracapacitor surge shield (0.2C–0.5C cell smoothing) and active constant-current pre-charge.</div>
 </div>
 
-<h2>3. PLE Engine &amp; Partnership Structure</h2>
+<h2>3. PLE Engine, MedTech Expansion &amp; Partnership Structure</h2>
 <ul>
   <li><strong>PLE Engine:</strong> Coupled multi-physics, thermal, electrical, fluid-flow, and mechanical pre-build simulation (dew-point, 60°C derating, HV pre-charge transients, cell swelling, vent flow) — also offered as an on-call diagnostic asset for The Melt's engineering team and cohort.</li>
+  <li><strong>MedTech, Neuro-Robotics &amp; Cognitive Exoskeleton Vault (Phase 2+ / Licensing / Spin-Out):</strong> Sonny &amp; Roz Protocols (deterministic EV/NDIS clinical &amp; Parkinson's motor-fluctuation care), "The Patch" &amp; Powered Physical Exoskeleton (hardware-enforced electromagnetic/friction fall-prevention killswitch), and Aether-Link BCI (≤0.78°C thermal shunt, 1,730:1 AER compression, ≤4.2 ms latency) — directly aligned to Melt Ventures' IoT (Medical Tech, Safety, Sensors) &amp; Advanced Manufacturing (Automation &amp; Robotics) mandates while keeping Phase 1 locked on the 100 kW Direct-DC Skid.</li>
   <li><strong>Melt Ventures Seed Capital:</strong> $100,000–$1.5M initial seed round (up to $1.5M follow-on), clean Australian Pty Ltd holding 100% of all 4 provisionals via IP Assignment Deed.</li>
   <li><strong>Milestone-Vested Workshop Equity (The Melt MMC):</strong> Additional 2%–5% milestone-vested equity/warrants earned as Lake Macquarie MMC delivers DFM, prototyping, and test validation.</li>
   <li><strong>Execution Roadmap:</strong> Stage 1 Prove (Q1 2027) → Stage 2 Prototype (Q1–Q2 2027) → Stage 3 Pilot (Q2–Q3 2027, 43.5% R&amp;D Tax Incentive) → Stage 4 Produce &amp; Scale (Q4 2027+, PCT filings).</li>
@@ -283,6 +284,7 @@ st.markdown(
         <a href="#pilot">100 kW Pilot</a>
         <a href="#verticals">Global Verticals</a>
         <a href="#ple-engine">PLE Engine</a>
+        <a href="#medtech-vault">MedTech &amp; Robotics</a>
         <a href="#partnership">Deal &amp; Milestones</a>
         <a href="#due-diligence">Due Diligence Pack</a>
       </div>
@@ -476,6 +478,64 @@ st.markdown(
     </div>
     """,
     unsafe_allow_html=True,
+)
+
+# ---------------------------------------------------------
+# 4B. MEDTECH, NEURO-ROBOTICS & COGNITIVE EXOSKELETON EXPANSION
+# ---------------------------------------------------------
+st.markdown('<div id="medtech-vault"></div>', unsafe_allow_html=True)
+st.markdown("## 🧬 MedTech, Neuro-Robotics & Cognitive Exoskeleton Expansion")
+st.caption(
+    "Extending our deterministic control and hardware-safety IP across Melt Ventures' **IoT (Medical Technologies, Safety, Sensors)** and **Advanced Manufacturing (Automation & Robotics, Deep Tech)** themes."
+)
+
+mt1, mt2, mt3 = st.columns(3)
+with mt1:
+    st.markdown(
+        """
+        <div class="light-card">
+          <span class="stage-badge stage-active">Cognitive &amp; Clinical SaaS</span>
+          <h4>1. The Sonny &amp; Roz Protocols</h4>
+          <ul>
+            <li><strong>Sonny Protocol:</strong> Deterministic Expected Value (EV) decision engine managing daily Energy MP budgets, Quest Board workload gating, and real-time <em>Voice Decipher</em> behavioral analytics for NDIS, neurodivergent support, and clinical care.</li>
+            <li><strong>Roz Protocol:</strong> Real-time physiological &amp; behavioral deciphering (e.g., Parkinson's motor fluctuations), Cognitive Veto safety gating, and automated Carer Shield lockdown.</li>
+          </ul>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+with mt2:
+    st.markdown(
+        """
+        <div class="light-card emerald">
+          <span class="stage-badge stage-next">Automation &amp; Robotics</span>
+          <h4>2. The "Patch" &amp; Powered Physical Exoskeleton</h4>
+          <ul>
+            <li><strong>Closed-Loop Telemetry Control:</strong> Bridges neural/physiological telemetry (compatible with Aether-Link BCI) directly to powered exoskeleton actuators for mechanical joint load distribution.</li>
+            <li><strong>Hardware-Enforced Killswitch:</strong> Deterministic safety override commanding motor controllers to apply electromagnetic and friction joint braking to prevent falls.</li>
+          </ul>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+with mt3:
+    st.markdown(
+        """
+        <div class="light-card gold">
+          <span class="stage-badge stage-planned">Deep Tech · IP Vault</span>
+          <h4>3. Aether-Link BCI IP Vault</h4>
+          <ul>
+            <li><strong>Thermal &amp; Power Architecture:</strong> High-channel cortical interface with CVD-diamond / pyrolytic-graphite thermal shunt (<strong>≤0.78°C</strong> tissue rise at 150 mW) and low-impedance subcutaneous Direct-DC power.</li>
+            <li><strong>On-Implant Compression:</strong> <strong>1,730:1</strong> on-implant AER neural compression delivering <strong>≤4.2 ms</strong> end-to-end latency.</li>
+          </ul>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+st.info(
+    "**Commercial Framing & Phase-1 Focus:** The **100 kW Direct-DC Microgrid & Sovereign Skid** remains the primary Phase-1 build focus for Lake Macquarie MMC. "
+    "**Sonny/Roz** (SaaS / NDIS clinical tooling) and the **Powered Exoskeleton / Aether-Link BCI** portfolio represent high-upside MedTech licensing, co-development, or dedicated spin-out pathways.",
 )
 
 # ---------------------------------------------------------
