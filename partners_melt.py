@@ -65,7 +65,7 @@ def _render_print_brief_html() -> str:
   <li><strong>PLE Engine:</strong> Coupled multi-physics, thermal, electrical, fluid-flow, and mechanical pre-build simulation (dew-point, 60°C derating, HV pre-charge transients, cell swelling, vent flow) — also offered as an on-call diagnostic asset for The Melt's engineering team and cohort.</li>
   <li><strong>MedTech, Neuro-Robotics &amp; Cognitive Exoskeleton Vault (Phase 2+ / Licensing / Spin-Out):</strong> Sonny &amp; Roz Protocols (deterministic EV/NDIS clinical &amp; Parkinson's motor-fluctuation care), "The Patch" &amp; Powered Physical Exoskeleton (hardware-enforced electromagnetic/friction fall-prevention killswitch), and Aether-Link BCI (≤0.78°C thermal shunt, 1,730:1 AER compression, ≤4.2 ms latency) — directly aligned to Melt Ventures' IoT (Medical Tech, Safety, Sensors) &amp; Advanced Manufacturing (Automation &amp; Robotics) mandates while keeping Phase 1 locked on the 100 kW Direct-DC Skid.</li>
   <li><strong>Melt Ventures Seed Capital:</strong> $100,000–$1.5M initial seed round (up to $1.5M follow-on), clean Australian Pty Ltd holding 100% of all 4 provisionals via IP Assignment Deed.</li>
-  <li><strong>Milestone-Vested Workshop Equity (The Melt MMC):</strong> Additional 2%–5% milestone-vested equity/warrants earned as Lake Macquarie MMC delivers DFM, prototyping, and test validation.</li>
+  <li><strong>Milestone-Vested Workshop Equity (The Melt MMC):</strong> Additional 2%–5% milestone-vested equity/warrants earned as Muswellbrook MMC (Upper Hunter — strategically positioned alongside mining, heavy-rail, and power-generation corridors) delivers DFM, prototyping, and test validation.</li>
   <li><strong>Execution Roadmap:</strong> Stage 1 Prove (Q1 2027) → Stage 2 Prototype (Q1–Q2 2027) → Stage 3 Pilot (Q2–Q3 2027, 43.5% R&amp;D Tax Incentive) → Stage 4 Produce &amp; Scale (Q4 2027+, PCT filings).</li>
 </ul>
 </body>
@@ -319,7 +319,7 @@ st.markdown('<div id="overview"></div>', unsafe_allow_html=True)
 st.markdown(
     """
     <div class="melt-hero">
-      <div class="melt-kicker">Australian Sovereign Clean-Tech Hardware · Lake Macquarie &amp; Central Coast, NSW</div>
+      <div class="melt-kicker">Australian Sovereign Clean-Tech Hardware · Upper Hunter (Muswellbrook MMC) &amp; Central Coast, NSW</div>
       <h1>Modular High-Voltage Direct-DC Power &amp; Zero-Water Thermal Platform</h1>
       <p>Proving a 100 kW behind-the-meter Direct-DC microgrid and green compute pilot on the Central Coast NSW—engineered to scale across multi-billion-dollar global energy, maritime, mining, and rail infrastructure.</p>
     </div>
@@ -348,7 +348,7 @@ with p_col1:
           <ul>
             <li><strong>Commercial Off-the-Shelf Foundation:</strong> Built on proven industrial power electronics, LFP cartridges, and standard liquid-cooling hardware—zero exotic materials or unproven science.</li>
             <li><strong>Proprietary IP Layer:</strong> Value sits in the integrated HV Direct-DC busbar topology, zero-water thermal loop control, and hardware-enforced cyber isolation.</li>
-            <li><strong>Onshore Build Priority:</strong> Engineered for Design for Manufacture (DFM) and physical assembly in the Hunter / Lake Macquarie region.</li>
+            <li><strong>Onshore Build Priority:</strong> Engineered for Design for Manufacture (DFM) and physical assembly at The Melt's <strong>Muswellbrook MMC</strong> in the Upper Hunter—strategically positioned right alongside Australia's mining, heavy-rail, and power-generation corridors.</li>
           </ul>
         </div>
         """,
@@ -534,7 +534,7 @@ with mt3:
     )
 
 st.info(
-    "**Commercial Framing & Phase-1 Focus:** The **100 kW Direct-DC Microgrid & Sovereign Skid** remains the primary Phase-1 build focus for Lake Macquarie MMC. "
+    "**Commercial Framing & Phase-1 Focus:** The **100 kW Direct-DC Microgrid & Sovereign Skid** remains the primary Phase-1 build focus for **Muswellbrook MMC** (Upper Hunter — right alongside mining, heavy-rail, and power-generation corridors). "
     "**Sonny/Roz** (SaaS / NDIS clinical tooling) and the **Powered Exoskeleton / Aether-Link BCI** portfolio represent high-upside MedTech licensing, co-development, or dedicated spin-out pathways.",
 )
 
@@ -593,7 +593,7 @@ with r2:
         <div class="light-card gold">
           <span class="stage-badge stage-next">Next · Q1–Q2 2027</span>
           <h4>Stage 2: PROTOTYPE</h4>
-          <p>DFM in Lake Macquarie MMC, sheet-metal &amp; composite enclosure fabrication, HV Direct-DC busbar, analog Sentinel airlock &amp; thermal loop assembly, compliance engineering.</p>
+          <p>DFM in Muswellbrook MMC (Upper Hunter — alongside mining, heavy-rail &amp; power-generation corridors), sheet-metal &amp; composite enclosure fabrication, HV Direct-DC busbar, analog Sentinel airlock &amp; thermal loop assembly, compliance engineering.</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -649,7 +649,7 @@ dd_rows = [
     },
     {
         "Workstream": "100 kW Pilot Budget & BOM",
-        "Deliverable": "Off-the-Shelf Hardware Bill of Materials, Lake Macquarie MMC Build Schedule & Costing",
+        "Deliverable": "Off-the-Shelf Hardware Bill of Materials, Muswellbrook MMC Build Schedule & Costing",
         "Access Tier": "Unlocked Under Mutual NDA",
         "Status": "✅ Ready",
     },
