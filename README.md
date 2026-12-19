@@ -13,5 +13,6 @@ streamlit run guardian_power.py
 - **Branch:** `main`
 - **Main file path:** `guardian_power.py`
 - **Recommended App URL:** `guardian-power.streamlit.app`
-- **Private Melt Partner Portal Route:** `guardian-power.streamlit.app/partners-melt` (or `?partner=melt`), gated by `MELT_PORTAL_CODE` (default `MELT2027`, configurable in `Settings → Secrets` or env var) and marked `noindex, nofollow`.
-- **Optional Secrets (`Settings → Secrets`):** `GITHUB_TOKEN`, `MELT_PORTAL_CODE`
+- **Partner Portal Route:** `guardian-power.streamlit.app/partners-melt` (or `?partner=melt`), **fail-closed** until `MELT_PORTAL_CODE_SHA256` (preferred 64-char hex SHA-256 digest) or `MELT_PORTAL_CODE` is set in **Settings → Secrets** or environment variables. Marked `noindex, nofollow`, zero hardcoded fallback passcode, zero URL query-param credentials, 5-attempt lockout cooldown, and Mutual NDA acknowledgement step.
+- **Security Note:** This repository is **public**. Do **not** store secrets, raw CAD, BOM, or unpublished IP specifications in source code. For confidential disclosures, host the partner portal from a private repo or send PDFs only after a signed Mutual NDA.
+- **Optional Secrets (`Settings → Secrets`):** `GITHUB_TOKEN`, `MELT_PORTAL_CODE_SHA256` (or `MELT_PORTAL_CODE`)
